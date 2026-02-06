@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MercaditoUTM")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+eb24bac3b836a09f759dc2dedb10a27c5c6fc124")]
 [assembly: System.Reflection.AssemblyProductAttribute("MercaditoUTM")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MercaditoUTM")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

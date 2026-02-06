@@ -14,11 +14,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\codigos\\MerrcaditoUTM\\MercaditoUTM\\MercaditoUTM.csproj",
+      "projectUniqueName": "C:\\dani\\MercaditoUTM\\MercaditoUTM\\MercaditoUTM.csproj",
       "projectName": "MercaditoUTM",
-      "projectPath": "C:\\codigos\\MerrcaditoUTM\\MercaditoUTM\\MercaditoUTM.csproj",
+      "projectPath": "C:\\dani\\MercaditoUTM\\MercaditoUTM\\MercaditoUTM.csproj",
       "packagesPath": "C:\\Users\\julia\\.nuget\\packages\\",
-      "outputPath": "C:\\codigos\\MerrcaditoUTM\\MercaditoUTM\\obj\\",
+      "outputPath": "C:\\dani\\MercaditoUTM\\MercaditoUTM\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
